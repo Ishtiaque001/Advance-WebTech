@@ -6,7 +6,8 @@ const std1: Student = {
     id: "23-99890-1",
     cgpa: 4.00,
     major: "CSE",
-    avator: studentImage
+    avator: studentImage,
+    Completed_Credit: 70
 }
 
 const std2: Student =
@@ -15,7 +16,9 @@ const std2: Student =
     id: "23-9790-1",
     cgpa: 2.25,
     major : "EEE",
-    avator: studentImage
+    avator: studentImage,
+    
+    Completed_Credit: 90
 }
 
 const std3: Student =
@@ -24,7 +27,9 @@ const std3: Student =
     id: "23-99866-1",
     cgpa: 3.35,
     major : "ECE",
-    avator: studentImage
+    avator: studentImage,
+    
+    Completed_Credit: 100
 }
 
 const std4: Student =
@@ -33,7 +38,9 @@ const std4: Student =
     id: "23-9660-1",
     cgpa: 2.78,
     major : "English",
-    avator: studentImage
+    avator: studentImage,
+    
+    Completed_Credit: 70
 }
 
 export default function App() {
