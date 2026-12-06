@@ -35,9 +35,10 @@
 .student-id {
     color: #1a5dc8;
 }
+
 .student-stats{
      display: flex;
-     align-content: center;
-     gap: 40px;
+     justify-content: center;
+     gap: 30px;
 }
 
