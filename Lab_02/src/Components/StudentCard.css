@@ -1,0 +1,44 @@
+
+
+
+
+
+.student-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+}
+    
+.student-avator{
+       width: 80px;
+       height: 80px;
+       border-radius: 10px;
+}
+
+.student-card {
+    padding: 10px;
+    margin : 1px;
+    background-color: rgb(199, 195, 195);
+    border: 1px solid #dbe4ef;
+    border-radius: 20px;
+    text-align: center;
+    font-family: system-ui, sans-serif;
+    color: #35435b;
+}
+
+.student-card h2 {
+    margin: 12px 0;
+    color: #182653;
+}
+
+.student-id {
+    color: #1a5dc8;
+}
+
+.student-stats{
+     display: flex;
+     justify-content: center;
+     gap: 30px;
+}
+
