@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from "react"
 import StudentCard, { type Student } from "./Components/StudentCard"
-import SearchBar from "./Components/SearchBar"
-import SortControls, { type SortOption } from "./Components/SortControls"
+import SearchBar from "./Components/SearchBar.js"
+import SortControls, { type SortOption } from "./Components/SortControls.js"
 import studentImage from "./assets/avator.png"
 import "./App.css"
+import DashboardHeader from "./Components/DashboardHeader"
 
 const initialStudents: Student[] = [
     {
@@ -104,7 +105,7 @@ export default function App() {
 
     return (
         <main className="dashboard">
-            <h1>Student Dashboard</h1>
+           <DashboardHeader />
 
             <SearchBar
                 value={searchQuery}

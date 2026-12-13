@@ -8,3 +8,29 @@ body {
 }
 
 
+:root {
+    color-scheme: light;
+    --page: #edf2f6;
+    --surface: #ffffff;
+    --text: #182653;
+    --border: #718198;
+    --link: #1a5dc8;
+    --selected: #182653;
+    --selected-text: #ffffff;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #111827;
+    --surface: #1f2937;
+    --text: #f1f5f9;
+    --border: #7a8aa0;
+    --link: #93c5fd;
+    --selected: #93c5fd;
+    --selected-text: #111827;
+}
+
+body {
+    background-color: var(--page);
+    color: var(--text);
+}

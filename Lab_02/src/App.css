@@ -55,3 +55,31 @@
     font-size: 18px;
     font-weight: 700;
 }
+
+
+
+.dashboard h1,
+.student-count,
+.student-card h2 {
+    color: var(--text);
+}
+
+.student-id {
+    color: var(--link);
+}
+
+.search-bar input,
+.sort-controls button,
+.dashboard-header button,
+.student-card,
+.student-card .favorite-button {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.sort-controls button.active,
+.student-card .favorite-button:hover {
+    background-color: var(--selected);
+    color: var(--selected-text);
+}
