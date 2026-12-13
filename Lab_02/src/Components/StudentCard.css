@@ -2,23 +2,22 @@
 
 
 
-
 .student-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
-
 }
-    
-.student-avator{
-       width: 80px;
-       height: 80px;
-       border-radius: 10px;
+
+.student-avator {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
 }
 
 .student-card {
-    padding: 10px;
-    margin : 1px;
+    padding: 18px;
+    margin: 1px;
     background-color: rgb(199, 195, 195);
     border: 1px solid #dbe4ef;
     border-radius: 20px;
@@ -36,9 +35,34 @@
     color: #1a5dc8;
 }
 
-.student-stats{
-     display: flex;
-     justify-content: center;
-     gap: 30px;
+.student-stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
 }
 
+.favorite-button {
+    border: 1px solid #182653;
+    border-radius: 8px;
+    padding: 8px 12px;
+    background-color: white;
+    color: #182653;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.favorite-button:hover {
+    background-color: #182653;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .student-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-stats {
+        flex-direction: column;
+        gap: 0;
+    }
+}
